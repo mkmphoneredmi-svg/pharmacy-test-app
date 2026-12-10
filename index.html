@@ -493,7 +493,6 @@
     });
 
     document.getElementById("add-later-button").addEventListener("click", () => {
-      if (!validateMemberRole()) return;
       document.getElementById("home-title").textContent = nameInput.value.trim();
       const currentUser = telegramApp?.initDataUnsafe?.user;
       const displayName = currentUser?.username || [currentUser?.first_name, currentUser?.last_name].filter(Boolean).join(" ");
